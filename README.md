@@ -28,15 +28,8 @@ Some of my work cannot be published: it holds client data, credentials, or code 
 employer. Writeups covering the architecture, the decisions, and the measured results are
 coming.
 
-**Penalyze** and **PenalyzeActive** are a price monitoring and competitor analysis suite for a
-tour operator in Antalya. Scraping and normalization across booking platforms, currency
-conversion, per-person comparison against competitors, plus a scheduled layer that scans
-around 500 hotels per run and flags properties falling behind. Replaced a manual process that
-took roughly five minutes per hotel; the current system checks about five hotels per minute.
-Over 300,000 analyses by 20+ active users, in production for more than a year.
+**Penalyze** and **PenalyzeActive** are a price monitoring and competitor analysis suite built for a tour operator. Scraping and normalization across booking platforms, currency conversion, per-person comparison against competitors, plus a scheduled layer that scans around 500 hotels per run and flags properties falling behind. Replaced a manual process that took roughly five minutes per hotel; the current system checks about five hotels per minute. Over 300,000 analyses by 20+ active users, in production for more than a year.
 
-**CarbonormAI** is a compliance agent for EU packaging regulation. Details pending my
-employer's approval.
 
 ---
 
