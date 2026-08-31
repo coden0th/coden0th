@@ -1,29 +1,43 @@
-# 👋 Hi, I'm Emir  
+# Emir Coşkun
 
-## 💻 About Me  
-Since my childhood, I have always been fascinated by computers and technology. Over the years, this curiosity turned into a passion for software development. I started learning programming on my own, experimenting with different languages, building small projects, and gradually improving my skills.  
+AI Developer at **Carbonorm**, building retrieval and reasoning systems for EU packaging
+regulation compliance. Undergraduate in **Artificial Intelligence and Data Engineering** at
+Istanbul Aydın University.
 
-I enjoy problem-solving, creating useful applications, and continuously expanding my knowledge. My journey has been entirely self-taught, which has given me a strong foundation in learning independently and adapting to new technologies.  
+Most of what I have built started as a real problem someone actually had: a tour operator
+losing hours to manual price checks, students needing practice questions that did not exist,
+a compliance team facing a 200-page regulation. I care about systems that survive contact
+with production, and about knowing where a language model should and should not be trusted
+inside one.
+
+**Working on:** retrieval and reasoning over legal text (knowledge graphs, provenance
+tracking, keeping deterministic logic separate from generation) · Turkish NLP, where
+English-centric tokenizers break down · production scraping and scheduling infrastructure.
+
+**Tools:** Python, C#/.NET 8, JavaScript, SQL · RAG and knowledge graphs, evaluation design,
+fine-tuning, agent tool-use · Redis, Celery, SQLite, WPF, Selenium · Linux, systemd, nginx,
+VPS deployment, open-weight models on rented GPUs.
+
+📧 emir@coskun.tech
+
+---
+
+### Not on GitHub
+
+Some of my work cannot be published: it holds client data, credentials, or code owned by my
+employer. Writeups covering the architecture, the decisions, and the measured results are
+coming.
+
+**Penalyze** and **PenalyzeActive** are a price monitoring and competitor analysis suite for a
+tour operator in Antalya. Scraping and normalization across booking platforms, currency
+conversion, per-person comparison against competitors, plus a scheduled layer that scans
+around 500 hotels per run and flags properties falling behind. Replaced a manual process that
+took roughly five minutes per hotel; the current system checks about five hotels per minute.
+Over 300,000 analyses by 20+ active users, in production for more than a year.
+
+**CarbonormAI** is a compliance agent for EU packaging regulation. Details pending my
+employer's approval.
 
 ---
 
-## 🛠️ Skills & Technologies  
--  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="20" height="20"/> </a> (strong knowledge, able to build complex applications with .NET Framework)  
-- <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="20" height="20"/> </a> (intermediate level, building structured web pages)  
-- <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="20" height="20"/> </a> (basic level, styling and layouts)  
-- <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="20" height="20"/> </a>  (between basic and intermediate level, adding interactivity to web projects)  
-- <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="20" height="20"/> </a> (basic level, scripting and data handling)  
-
----
-
-## 📬 Contact  
-- **Email:** [emir@coskun.tech](mailto:emir@coskun.tech)  
-
----
-
-## 🌱 What I'm Learning  
-- Deepening my knowledge in **JavaScript** and **Python**  
-- Exploring **modern .NET technologies** to enhance my C# expertise  
-- Getting into **Artificial Intelligence (AI)** and **Data Engineering**, learning how to build intelligent systems and work with large-scale data  
-
----
+I use AI coding assistants heavily, the way I would use any other tool: I decide what gets built and why, and I check what comes back. The architecture, the data modeling, and the evaluation methodology in these projects are mine. Ask me about any decision in them.
